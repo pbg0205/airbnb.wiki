@@ -1,1 +1,0 @@
-- 2021.05.18(Tue) : [숙소 검색 및 요금 범위 조회 API](https://www.notion.so/API-0a504ddcccad44b78e33d887ec04bc8f)
